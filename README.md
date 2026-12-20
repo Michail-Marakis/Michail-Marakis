@@ -5,7 +5,7 @@
 
 I am currently working on my undergraduate thesis,
 *Trajectory Planning and Optimization in Dynamic Systems*,
-under the supervision of Prof. [Iordanis Koutsopoulos](https://www.aueb.gr/en/faculty_page/koutsopoulos-iordanis).
+under the supervision of Prof. [Iordanis Koutsopoulos](https://scholar.google.com/citations?user=Bq_GqyIAAAAJ&hl=en).
 
 My main interests lie in Systems and Control, Robotics, and Machine Learning. I enjoy using mathematics to model the physical world and exploring how control theory and machine learning can be combined to develop intelligent and autonomous systems.
 
